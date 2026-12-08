@@ -2,7 +2,7 @@
 
 **Production-grade, lightweight, native Linux bi-directional Google Drive sync client built for Wayland and KDE Plasma 6 on Arch Linux / CachyOS.**
 
-[![Lint & Type Check](https://github.com/morganlowe/BearSync/actions/workflows/lint.yml/badge.svg)](https://github.com/morganlowe/BearSync/actions/workflows/lint.yml)
+[![Lint & Type Check](https://github.com/Aureustaur/BearSync/actions/workflows/lint.yml/badge.svg)](https://github.com/Aureustaur/BearSync/actions/workflows/lint.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Platform: Arch / CachyOS](https://img.shields.io/badge/Platform-Arch%20%7C%20CachyOS-1793d1)](https://cachyos.org/)
 [![Desktop: KDE Plasma 6 Wayland](https://img.shields.io/badge/Desktop-KDE%20Plasma%206%20Wayland-3daee9)](https://kde.org/plasma-desktop/)
@@ -81,7 +81,7 @@ sudo pacman -S --needed \
 Clone the repository and install in editable or user mode:
 
 ```bash
-git clone https://github.com/morganlowe/BearSync.git
+git clone https://github.com/Aureustaur/BearSync.git
 cd gdrive-sync
 pip install --no-build-isolation --user -e .
 ```
