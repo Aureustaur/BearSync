@@ -1,6 +1,6 @@
 # Maintainer: BearSync Contributors <maintainers@bearsync.org>
 pkgname=gdrive-sync
-pkgver=1.0.0
+pkgver=1.0.1
 pkgrel=1
 pkgdesc="Lightweight native Wayland & KDE Plasma 6 bi-directional Google Drive sync client"
 arch=('any')

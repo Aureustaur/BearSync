@@ -162,7 +162,7 @@ Build a native Arch Linux package using `makepkg` via the included build script 
 
 ```bash
 ./packaging/arch/build-arch.sh
-sudo pacman -U dist/gdrive-sync-1.0.0-1-any.pkg.tar.zst
+sudo pacman -U dist/gdrive-sync-1.0.1-1-any.pkg.tar.zst
 ```
 
 ### Debian / Ubuntu (`.deb`)
@@ -171,7 +171,7 @@ Build a native `.deb` package on any Linux host (via `dpkg-deb`) or using `dpkg-
 
 ```bash
 ./packaging/debian/build-deb.sh
-sudo apt install ./dist/gdrive-sync_1.0.0-1_all.deb
+sudo apt install ./dist/gdrive-sync_1.0.1-1_all.deb
 ```
 
 ---

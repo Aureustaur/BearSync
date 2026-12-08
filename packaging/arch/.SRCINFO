@@ -1,6 +1,6 @@
 pkgbase = gdrive-sync
 	pkgdesc = Lightweight native Wayland & KDE Plasma 6 bi-directional Google Drive sync client
-	pkgver = 1.0.0
+	pkgver = 1.0.1
 	pkgrel = 1
 	url = https://github.com/Aureustaur/BearSync
 	arch = any
@@ -19,7 +19,7 @@ pkgbase = gdrive-sync
 	depends = python-google-auth-oauthlib
 	depends = python-google-auth-httplib2
 	optdepends = xdg-desktop-portal-kde: Native KDE Plasma 6 dark/light & accent color scheme tracking
-	source = gdrive-sync-1.0.0.tar.gz
+	source = gdrive-sync-1.0.1.tar.gz
 	sha256sums = SKIP
 
 pkgname = gdrive-sync

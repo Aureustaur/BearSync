@@ -3,7 +3,7 @@ set -euo pipefail
 
 PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 PKGNAME="gdrive-sync"
-PKGVER="1.0.0"
+PKGVER="1.0.1"
 PKGREL="1"
 DEB_ARCH="all"
 DEB_NAME="${PKGNAME}_${PKGVER}-${PKGREL}_${DEB_ARCH}"

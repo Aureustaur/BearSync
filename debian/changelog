@@ -1,3 +1,10 @@
+gdrive-sync (1.0.1-1) unstable; urgency=medium
+
+  * Update repository URLs, package metadata, and documentation for the
+    Aureustaur GitHub migration.
+
+ -- BearSync Contributors <maintainers@bearsync.org>  Mon, 07 Dec 2026 23:30:00 -0600
+
 gdrive-sync (1.0.0-1) unstable; urgency=medium
 
   * Initial release of BearSync (gdrive-sync) for Debian / Ubuntu.
