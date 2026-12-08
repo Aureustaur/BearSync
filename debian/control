@@ -9,7 +9,7 @@ Build-Depends:
  python3-setuptools,
  pybuild-plugin-pyproject
 Standards-Version: 4.6.2
-Homepage: https://github.com/morganlowe/BearSync
+Homepage: https://github.com/Aureustaur/BearSync
 Rules-Requires-Root: no
 
 Package: gdrive-sync

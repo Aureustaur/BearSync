@@ -1,6 +1,6 @@
 [Unit]
 Description=BearSync - Native Wayland & KDE Plasma Google Drive Bi-Directional Sync Client
-Documentation=https://github.com/morganlowe/BearSync
+Documentation=https://github.com/Aureustaur/BearSync
 After=graphical-session.target network-online.target dbus.socket
 Wants=network-online.target
 PartOf=graphical-session.target

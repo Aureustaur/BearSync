@@ -58,7 +58,7 @@ Installed-Size: ${INSTALLED_SIZE}
 Depends: python3 (>= 3.10), python3-pyqt6, qt6-wayland, libqt6svg6, python3-watchdog, python3-googleapi, python3-google-auth, python3-google-auth-oauthlib, python3-google-auth-httplib2
 Recommends: xdg-desktop-portal-kde
 Maintainer: BearSync Contributors <maintainers@bearsync.org>
-Homepage: https://github.com/morganlowe/BearSync
+Homepage: https://github.com/Aureustaur/BearSync
 Description: Native Wayland & KDE Plasma 6 bi-directional Google Drive sync client
  BearSync (gdrive-sync) is a lightweight, native Linux bi-directional Google
  Drive synchronization client designed for Wayland and KDE Plasma 6.

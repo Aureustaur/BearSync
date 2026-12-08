@@ -4,7 +4,7 @@ pkgver=1.0.0
 pkgrel=1
 pkgdesc="Lightweight native Wayland & KDE Plasma 6 bi-directional Google Drive sync client"
 arch=('any')
-url="https://github.com/morganlowe/BearSync"
+url="https://github.com/Aureustaur/BearSync"
 license=('GPL-3.0-or-later')
 depends=(
     'python'

@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: gdrive-sync
 Upstream-Contact: BearSync Contributors <maintainers@bearsync.org>
-Source: https://github.com/morganlowe/BearSync
+Source: https://github.com/Aureustaur/BearSync
 
 Files: *
 Copyright: 2026 BearSync Contributors
